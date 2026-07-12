@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:news_app2/provider/change_appBar_provider.dart';
 import 'package:news_app2/provider/name_tab_provider.dart';
-import 'package:news_app2/ui/home/category_details/category_details.dart';
+import 'package:news_app2/ui/home/category_details/source_details.dart';
 import 'package:news_app2/ui/home/home_screen.dart';
 import 'package:news_app2/utils/app_theme.dart';
 import 'package:provider/provider.dart';

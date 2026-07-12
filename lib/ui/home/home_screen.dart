@@ -1,11 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:news_app2/models/category_model.dart';
 import 'package:news_app2/provider/change_appBar_provider.dart';
-import 'package:news_app2/ui/home/category_details/category_details.dart';
+import 'package:news_app2/ui/home/category_details/source_details.dart';
 import 'package:news_app2/ui/home/drawer/drawe_widget.dart';
 import 'package:news_app2/ui/home/welcome_page/initial_page.dart';
 import 'package:news_app2/utils/app_colors.dart';
-import 'package:news_app2/utils/app_styles.dart';
 import 'package:provider/provider.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -42,7 +41,7 @@ class _HomeScreenState extends State<HomeScreen> {
       ),
       body: selectedCategory == null 
       ? InitialPage(onViewAllTap: onViewAllTap,)
-      : CategoryDetails(category: selectedCategory!,),
+      : SourceDetails(category: selectedCategory!,),
     );
   }
 
